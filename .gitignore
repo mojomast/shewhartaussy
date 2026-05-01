@@ -1,0 +1,6 @@
+/shewharta
+/shewhartaussy
+*.test
+coverage.out
+vendor/
+.built
